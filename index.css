@@ -1,0 +1,168 @@
+/* =========================
+   THEME VARIABLES
+   ========================= */
+
+/* Default = DARK (matches your current design exactly) */
+:root {
+  --bg: #1f2937;
+  --panel: #273549;
+  --surface: #1f2937;
+  --accent: #6943ff;
+  --accent-border: #b295ff;
+  --text: #ffffff;
+  --textUnit: #ffffff;
+  --text-soft: #f4f4f4;
+  --muted: #ccc1ff;
+  --link: #b295ff;
+  --btn-text: #3d3d3d;
+}
+
+/* Light theme (only used when data-theme="light" is set) */
+html[data-theme="light"] {
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --surface: #f4f4f4;
+  --accent: #6943ff;
+  --accent-border: #b295ff;
+  --text: #ffffff;
+  --textUnit: #353535;
+  --text-soft: #f4f4f4;
+  --muted: #5a537b;
+  --link: #4f46e5;
+  --btn-text: #111827;
+}
+
+/* =========================
+   BASE STYLES
+   ========================= */
+
+html {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  min-height: 100dvh;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+.unit-to-convert {
+  background-color: var(--accent);
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.title {
+  font-size: 38px;
+  padding: 30px 0;
+  font-weight: 800;
+}
+
+#start-unit {
+  font-size: 58px;
+  width: auto;
+  margin: 20px auto 30px;
+}
+
+input {
+  width: 100%;
+  max-width: 117px;
+  text-align: center;
+  background-color: var(--accent);
+  border: 2px solid var(--accent-border);
+  color: var(--text-soft);
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn {
+  margin-bottom: 30px;
+  border-radius: 5px;
+  padding: 10px 25px;
+  border: none;
+  color: var(--btn-text);
+}
+
+.outer-result-container {
+  background-color: var(--surface);
+}
+
+.results-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--surface);
+  padding: 40px 0;
+  margin: 0px 25px;
+}
+
+.result {
+  background-color: var(--panel);
+  margin: 25px auto 0px auto;
+  width: 100%;
+}
+
+.unit {
+  color: var(--muted);
+  font-size: 20px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.unit-result {
+  color: var(--textUnit);
+  margin-bottom: 30px;
+}
+
+footer {
+  background-color: var(--panel);
+  color: var(--textUnit);
+  padding: 20px 0;
+}
+
+footer a {
+  color: var(--link);
+}
+
+/* =========================
+   THEME TOGGLE
+   ========================= */
+
+#themeToggle {
+  position: fixed;
+  top: clamp(0.75rem, 2vw, 1.5rem);
+  right: clamp(0.75rem, 2vw, 1.5rem);
+  z-index: 1000;
+  background-color: var(--accent);
+  border: none;
+}
+
+#themeToggle svg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}

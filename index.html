@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit converter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link type="text/css" rel="stylesheet" href="./index.css" />
+    <script src="./index.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <button
+        id="themeToggle"
+        type="button"
+        aria-label="Switch to light mode"
+      ></button>
+      <section class="unit-to-convert">
+        <h1 class="title">Metric/Imperial Unit Conversion</h1>
+
+        <form>
+          <label for="start-unit">Unit to convert:</label>
+          <input
+            id="start-unit"
+            name="start-unit"
+            type="number"
+            class="start-unit"
+            step="any"
+            placeholder="20"
+            required
+          />
+          <button type="submit" class="btn convert">Convert</button>
+        </form>
+      </section>
+
+      <section class="outer-result-container">
+        <div class="results-container"></div>
+      </section>
+    </main>
+
+    <footer>
+      Created By
+      <a
+        href="https://www.linkedin.com/in/federico-celia-13b3851a8/"
+        target="_blank"
+        >Federico Celia</a
+      >
+    </footer>
+  </body>
+</html>
